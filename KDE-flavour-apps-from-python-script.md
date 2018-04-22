@@ -1,4 +1,4 @@
-You may have wondered, why those KDE widgets ship with Qt-Designer, when all they do is segfaulting. Turns out, that you can design a KDE GUI app using those widgets and run it as a python app using [pykdeuic4](https://sigoa.github.io/pykde4/html/designer.html). 
+You may have wondered, why those KDE widgets ship with Qt-Designer, when all they do is segfaulting. Turns out, that you can design a KDE GUI app using those widgets and run it as a python app using [pykdeuic4](https://sigoa.github.io/pykde4/html/designer.html) looking e.g. like so: ![screenshot](https://github.com/sigoa/pykde4/blob/master/example-for-real/pyKDE-Qt-Designer.jpg)
 
 ***
 
